@@ -29,7 +29,7 @@
     @if(Session::get('lang_dir') == 'right_to_left')
     <link rel="stylesheet" href="{{ asset('frontend/assets/css/rtl-utils.css') }}">
     @endif
-    <link rel="stylesheet" href="{{ asset('frontend/assets/css/custom.css') }}">
+    <link rel="stylesheet" href="{{ asset('frontend/assets/css/custom.css') }}?v={{ @filemtime(public_path('frontend/assets/css/custom.css')) ?: time() }}">
     <link rel="stylesheet" href="{{ asset('frontend/assets/css/cookie_consent.css') }}">
 
     <link rel="stylesheet" href="{{ asset('global/toastr/toastr.min.css') }}">

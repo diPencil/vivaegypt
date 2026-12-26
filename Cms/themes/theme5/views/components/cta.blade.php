@@ -29,11 +29,11 @@
 
                         <a class="mb-10 d-inline-block mr-5"
                             href="tel:+201103900468">
-                            <img src="{{ asset('frontend/assets/img/shape/badge-call-us.png') }}" class="viva-cta-badge" alt="Call us now"></a>
+                            <img src="{{ asset('frontend/assets/img/shape/badge-call-us.png') }}" class="viva-cta-badge" style="height:54px !important;width:auto !important;max-width:190px !important;object-fit:contain;" alt="Call us now"></a>
 
                         <a class="mb-10 d-inline-block"
                             href="{{ url('/contact-us') }}">
-                            <img src="{{ asset('frontend/assets/img/shape/badge-booking-request.png') }}" class="viva-cta-badge" alt="Send a booking request">
+                            <img src="{{ asset('frontend/assets/img/shape/badge-booking-request.png') }}" class="viva-cta-badge" style="height:54px !important;width:auto !important;max-width:190px !important;object-fit:contain;" alt="Send a booking request">
                         </a>
 
                     </div>

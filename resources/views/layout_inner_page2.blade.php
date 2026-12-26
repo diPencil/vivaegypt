@@ -32,7 +32,7 @@
     @if(Session::get('lang_dir') == 'right_to_left')
     <link rel="stylesheet" href="{{ asset('frontend/assets/css/rtl-utils.css') }}">
     @endif
-    <link rel="stylesheet" href="{{ asset('frontend/assets/css/custom.css') }}">
+    <link rel="stylesheet" href="{{ asset('frontend/assets/css/custom.css') }}?v={{ @filemtime(public_path('frontend/assets/css/custom.css')) ?: time() }}">
     @if(Session::get('lang_dir') == 'right_to_left')
     <link rel="stylesheet" href="{{ asset('frontend/assets/css/theme1-rtl.css') }}">
     @endif
@@ -415,7 +415,7 @@
             </div>
             <div class="tg-footer-copyright text-center">
                 <span>
-                    Copyright 2026, Viva Egypt Travel. All Rights Reserved. <span class="tg-developed-by">Developed by <a href="https://dipencil.com" target="_blank" rel="noopener" class="tg-developed-by-link"><img src="{{ asset('frontend/assets/img/pencil-logo-white.png') }}" alt="Pencil" class="tg-developed-by-logo"> dipencil.com</a></span>
+                    Copyright 2026, Viva Egypt Travel. All Rights Reserved. <span class="tg-developed-by">Developed by <a href="https://dipencil.com" target="_blank" rel="noopener" class="tg-developed-by-link"><img src="{{ asset('frontend/assets/img/pencil-logo-white.png') }}" alt="Pencil" class="tg-developed-by-logo" style="height:20px !important;width:auto !important;max-width:110px !important;object-fit:contain;vertical-align:middle;display:inline-block;"> dipencil.com</a></span>
                 </span>
             </div>
         </div>
