@@ -17,11 +17,11 @@
                         </h2>
                         <div class="tg-cta-3-apps d-flex align-items-center">
                             <a class="d-inline-block mr-10"
-                                href="{{ getTranslatedValue($theme4_cta, 'google_play_link') }}">
-                                <img src="{{ asset('frontend/assets/img/shape/google.png') }}" alt=""></a>
+                                href="tel:+201103900468">
+                                <img src="{{ asset('frontend/assets/img/shape/badge-call-us.png') }}" alt=""></a>
 
-                            <a class="d-inline-block" href="{{ getTranslatedValue($theme4_cta, 'apple_store_link') }}">
-                                <img src="{{ asset('frontend/assets/img/shape/app.png') }}" alt="">
+                            <a class="d-inline-block" href="{{ url('/contact-us') }}">
+                                <img src="{{ asset('frontend/assets/img/shape/badge-booking-request.png') }}" alt="">
                             </a>
                         </div>
                     </div>

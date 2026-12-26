@@ -28,17 +28,15 @@
                             </div>
                             <div class="tg-footer-social">
                                 @if ($footer->facebook)
-                                <a href="{{ $footer->facebook }}"><i class="fa-brands fa-facebook-f"></i></a>
+                                <a href="https://www.facebook.com/VivaEgyptTravelExcursions" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
                                 @endif
                                 @if ($footer->twitter)
-                                <a href="{{ $footer->twitter }}"><i class="fa-brands fa-twitter"></i></a>
+                                <a href="https://x.com/VivaEgyptTravel" target="_blank" rel="noopener" aria-label="X"><i class="fa-brands fa-twitter"></i></a>
                                 @endif
                                 @if ($footer->instagram)
-                                <a href="{{ $footer->instagram }}"><i class="fa-brands fa-instagram"></i></a>
+                                <a href="https://www.instagram.com/vivaegypttravel/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
                                 @endif
-                                @if ($footer->linkedin)
-                                <a href="{{ $footer->linkedin }}"><i class="fa-brands fa-linkedin-in"></i></a>
-                                @endif
+                                <a href="https://www.youtube.com/@vivaegypttravel8857" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
                             </div>
                         </div>
                     </div>
@@ -125,7 +123,7 @@
         </div>
         <div class="tg-footer-copyright text-center">
             <span>
-                {{ __('brand.copyright') }}
+                {{ __('brand.copyright') }} <span class="tg-developed-by">Developed by <a href="https://dipencil.com" target="_blank" rel="noopener" class="tg-developed-by-link"><img src="{{ asset('frontend/assets/img/pencil-logo.png') }}" alt="Pencil" class="tg-developed-by-logo"> dipencil.com</a></span>
             </span>
         </div>
     </div>

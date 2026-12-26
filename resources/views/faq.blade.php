@@ -31,16 +31,30 @@
                         <div class="tg-faq-content">
                             <div class="accordion tg-custom-accordion" id="accordionExample">
                                 @php
-                                    $faqs = [
-                                        ['q' => __('brand.faq_1_q'), 'a' => __('brand.faq_1_a')],
-                                        ['q' => __('brand.faq_2_q'), 'a' => __('brand.faq_2_a')],
-                                        ['q' => __('brand.faq_3_q'), 'a' => __('brand.faq_3_a')],
-                                        ['q' => __('brand.faq_4_q'), 'a' => __('brand.faq_4_a')],
-                                        ['q' => __('brand.faq_5_q'), 'a' => __('brand.faq_5_a')],
-                                        ['q' => __('brand.faq_6_q'), 'a' => __('brand.faq_6_a')],
-                                        ['q' => __('brand.faq_7_q'), 'a' => __('brand.faq_7_a')],
-                                        ['q' => __('brand.faq_8_q'), 'a' => __('brand.faq_8_a')],
-                                    ];
+                                    $faqs = [];
+                                    if (!empty($admin_faqs) && $admin_faqs->isNotEmpty()) {
+                                        foreach ($admin_faqs as $admin_faq) {
+                                            $faqs[] = ['q' => $admin_faq->question, 'a' => $admin_faq->answer];
+                                        }
+                                    } else {
+                                        foreach (getTranslatedSlides($faq, 'slides') as $faq_slide) {
+                                            if (!empty($faq_slide['title'])) {
+                                                $faqs[] = ['q' => $faq_slide['title'], 'a' => $faq_slide['description'] ?? ''];
+                                            }
+                                        }
+                                    }
+                                    if (empty($faqs)) {
+                                        $faqs = [
+                                            ['q' => __('brand.faq_1_q'), 'a' => __('brand.faq_1_a')],
+                                            ['q' => __('brand.faq_2_q'), 'a' => __('brand.faq_2_a')],
+                                            ['q' => __('brand.faq_3_q'), 'a' => __('brand.faq_3_a')],
+                                            ['q' => __('brand.faq_4_q'), 'a' => __('brand.faq_4_a')],
+                                            ['q' => __('brand.faq_5_q'), 'a' => __('brand.faq_5_a')],
+                                            ['q' => __('brand.faq_6_q'), 'a' => __('brand.faq_6_a')],
+                                            ['q' => __('brand.faq_7_q'), 'a' => __('brand.faq_7_a')],
+                                            ['q' => __('brand.faq_8_q'), 'a' => __('brand.faq_8_a')],
+                                        ];
+                                    }
                                 @endphp
 
                                 @foreach ($faqs as $key => $slide)
@@ -107,12 +121,12 @@
                             <div class="col-lg-4 col-md-6">
                                 <div class="tg-cta-apps">
                                     <a class="mb-20 d-inline-block mr-5"
-                                        href="{{ getTranslatedValue($footer_cta, 'apple_store_link') }}">
-                                        <img src="{{ asset('frontend/assets/img/shape/google.png') }}" alt="">
+                                        href="tel:+201103900468">
+                                        <img src="{{ asset('frontend/assets/img/shape/badge-call-us.png') }}" alt="">
                                     </a>
                                     <a class="mb-20 d-inline-block"
-                                        href="{{ getTranslatedValue($footer_cta, 'google_play_link') }}">
-                                        <img src="{{ asset('frontend/assets/img/shape/app.png') }}" alt="">
+                                        href="{{ url('/contact-us') }}">
+                                        <img src="{{ asset('frontend/assets/img/shape/badge-booking-request.png') }}" alt="">
                                     </a>
                                 </div>
                             </div>

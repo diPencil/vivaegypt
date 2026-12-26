@@ -45,19 +45,16 @@
         <div class="social-links">
             <ul class="list-wrap">
                 @if ($footer->facebook)
-                    <li><a href="{{ $footer->facebook }}"><i class="fab fa-facebook-f"></i></a></li>
+                    <li><a href="https://www.facebook.com/VivaEgyptTravelExcursions" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a></li>
                 @endif
                 @if ($footer->twitter)
-                    <li><a href="{{ $footer->twitter }}"><i class="fab fa-twitter"></i></a></li>
+                    <li><a href="https://x.com/VivaEgyptTravel" target="_blank" rel="noopener" aria-label="X"><i class="fab fa-twitter"></i></a></li>
                 @endif
                 @if ($footer->instagram)
-                    <li><a href="{{ $footer->instagram }}"><i class="fab fa-instagram"></i></a></li>
-                @endif
-                @if ($footer->linkedin)
-                    <li><a href="{{ $footer->linkedin }}"><i class="fab fa-linkedin-in"></i></a></li>
+                    <li><a href="https://www.instagram.com/vivaegypttravel/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a></li>
                 @endif
                 @if ($footer->youtube)
-                    <li><a href="{{ $footer->youtube }}"><i class="fab fa-youtube"></i></a></li>
+                    <li><a href="https://www.youtube.com/@vivaegypttravel8857" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a></li>
                 @endif
             </ul>
         </div>

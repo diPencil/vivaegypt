@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html class="no-js" lang="en">
+<html class="no-js" lang="{{ Session::get('front_lang', 'en') }}" dir="{{ Session::get('lang_dir') == 'right_to_left' ? 'rtl' : 'ltr' }}">
 
 <head>
     <!-- Meta Tags -->
@@ -246,24 +246,24 @@
             <div class="offCanvas__side-info mb-30">
                 <div class="contact-list mb-30">
                     <h4>Office Address</h4>
-                    <p>123/A, Miranda City Likaoli <br> Prikano, Dope</p>
+                    <p>Egypt – Red Sea – Hurghada Airport Road – Building N.9, 1st Floor</p>
                 </div>
                 <div class="contact-list mb-30">
                     <h4>Phone Number</h4>
-                    <p>+0989 7876 9865 9</p>
-                    <p>+(090) 8765 86543 85</p>
+                    <p>+201103900468</p>
+                    <p></p>
                 </div>
                 <div class="contact-list mb-30">
                     <h4>Email Address</h4>
-                    <p>info@example.com</p>
-                    <p>example.mail@hum.com</p>
+                    <p>info@vivaegypttravels.com</p>
+                    <p></p>
                 </div>
             </div>
             <div class="offCanvas__social-icon mt-30">
-                <a href="javascript:void(0)"><i class="fab fa-facebook-f"></i></a>
-                <a href="javascript:void(0)"><i class="fab fa-twitter"></i></a>
-                <a href="javascript:void(0)"><i class="fab fa-google-plus-g"></i></a>
-                <a href="javascript:void(0)"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.facebook.com/VivaEgyptTravelExcursions" target="_blank" rel="noopener"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://x.com/VivaEgyptTravel" target="_blank" rel="noopener"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.youtube.com/@vivaegypttravel8857" target="_blank" rel="noopener"><i class="fab fa-youtube"></i></a>
+                <a href="https://www.instagram.com/vivaegypttravel/" target="_blank" rel="noopener"><i class="fab fa-instagram"></i></a>
             </div>
         </div>
         <div class="offCanvas__overly"></div>

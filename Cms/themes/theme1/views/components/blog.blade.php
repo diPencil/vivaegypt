@@ -55,7 +55,7 @@
                             </h3>
                             <div class="tg-blog-date">
                                 <span class="mr-20"><i class="fa-light fa-calendar"></i>
-                                    {{ $firstBlog->created_at->format('jS M, Y') }}</span>
+                                    {{ $firstBlog->updated_at->format('jS M, Y') }}</span>
                                 @if ($firstBlog?->translate?->reading_time)
                                     <span><i class="fa-regular fa-clock"></i>
                                         {{ $firstBlog?->translate?->reading_time }} </span>
@@ -90,7 +90,7 @@
                                                 </h3>
                                                 <div class="tg-blog-date">
                                                     <span class="mr-20"><i class="fa-light fa-calendar"></i>
-                                                        {{ $blog->created_at->format('jS M, Y') }}</span>
+                                                        {{ $blog->updated_at->format('jS M, Y') }}</span>
                                                     @if ($blog?->translate?->reading_time)
                                                         <span><i class="fa-regular fa-clock"></i>
                                                             {{ $blog?->translate?->reading_time }} </span>

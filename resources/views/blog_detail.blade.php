@@ -50,7 +50,7 @@
                                                 d="M9.76501 0.777771V3.26668M4.23413 0.777771V3.26668M0.777344 5.75548H13.2218M2.16006 2.02211H11.8391C12.6027 2.02211 13.2218 2.57927 13.2218 3.26656V11.9778C13.2218 12.6651 12.6027 13.2222 11.8391 13.2222H2.16006C1.39641 13.2222 0.777344 12.6651 0.777344 11.9778V3.26656C0.777344 2.57927 1.39641 2.02211 2.16006 2.02211Z"
                                                 stroke="#C62828" stroke-width="0.977778" stroke-linecap="round"
                                                 stroke-linejoin="round" />
-                                        </svg> {{ $blog->created_at->format('d M, Y') }}
+                                        </svg> {{ $blog->updated_at->format('d M, Y') }}
                                     </span>
                                     <span>
                                         <svg width="18" height="14" xmlns="http://www.w3.org/2000/svg"
@@ -64,7 +64,7 @@
                                 </div>
                                 <h2 class="tg-blog-standard-title"> {{ $blog?->title }}
                                 </h2>
-                                {!! $blog->description !!}
+                                <div class="tg-blog-article-body">{!! $blog->description !!}</div>
                             </div>
                         </div>
 
@@ -82,10 +82,8 @@
                             <div class="tg-blog-details-social mb-10">
                                 <span>Share:</span>
                                 <a  target="_blank" href="https://www.facebook.com/sharer/sharer.php?u={{ route('blog', $blog->slug) }}&t={{ $blog->title }}"><i class="fa-brands fa-facebook-f"></i></a>
-                                <a target="_blank" href="https://twitter.com/share?text={{ $blog->title }}&url={{ route('blog', $blog->slug) }}"><i class="fa-brands fa-twitter"></i></a>
-                                <a target="_blank" href="https://www.instagram.com/?url={{ route('blog', $blog->slug) }}"><i class="fa-brands fa-instagram"></i></a>
-                                <a target="_blank" href="https://www.linkedin.com/shareArticle?mini=true&url={{ route('blog', $blog->slug) }}&title={{ $blog->title }}"><i class="fa-brands fa-pinterest-p"></i></a>
-                                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                                <a target="_blank" href="https://x.com/intent/tweet?text={{ $blog->title }}&url={{ route('blog', $blog->slug) }}"><i class="fa-brands fa-twitter"></i></a>
+                                <a target="_blank" rel="noopener" href="https://www.youtube.com/@vivaegypttravel8857" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
                             </div>
                         </div>
                         <div class="tg-tour-about-cus-review-wrap tg-blog-details-review mb-25">

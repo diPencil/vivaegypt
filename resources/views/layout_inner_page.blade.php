@@ -133,16 +133,16 @@
                                     <div class="tg-footer-social">
                                         <h5 class="text-white mb-15" style="font-size: 16px;">{{ __('translate.Follow us:') }}</h5>
                                         @isset($footer->facebook)
-                                            <a href="{{ $footer->facebook }}"><i class="fa-brands fa-facebook-f"></i></a>
+                                            <a href="https://www.facebook.com/VivaEgyptTravelExcursions" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
                                         @endisset
                                         @isset($footer->twitter)
-                                            <a href="{{ $footer->twitter }}"><i class="fa-brands fa-twitter"></i></a>
+                                            <a href="https://x.com/VivaEgyptTravel" target="_blank" rel="noopener" aria-label="X"><i class="fa-brands fa-twitter"></i></a>
                                         @endisset
                                         @isset($footer->instagram)
-                                            <a href="{{ $footer->instagram }}"><i class="fa-brands fa-instagram"></i></a>
+                                            <a href="https://www.instagram.com/vivaegypttravel/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
                                         @endisset
                                         @isset($footer->youtube)
-                                            <a href="{{ $footer->youtube }}"><i class="fa-brands fa-youtube"></i></a>
+                                            <a href="https://www.youtube.com/@vivaegypttravel8857" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
                                         @endisset
                                     </div>
                                 </div>
@@ -167,10 +167,10 @@
                             <div class="tg-footer-widget tg-footer-link mb-40">
                                 <h3 class="tg-footer-widget-title mb-25">{{ __('translate.Utility Pages') }}</h3>
                                 <ul>
-                                    <li><a href="#">{{ __('translate.Privacy Policy') }}</a></li>
-                                    <li><a href="#">{{ __('translate.Terms and Condition') }}</a></li>
-                                    <li><a href="#">{{ __('translate.FAQ') }}</a></li>
-                                    <li><a href="#">{{ __('translate.Destinations') }}</a></li>
+                                    <li><a href="{{ route('privacy-policy') }}">{{ __('translate.Privacy Policy') }}</a></li>
+                                    <li><a href="{{ route('terms-conditions') }}">{{ __('translate.Terms & Conditions') }}</a></li>
+                                    <li><a href="{{ route('faq') }}">{{ __('translate.FAQ') }}</a></li>
+                                    <li><a href="{{ route('front.tourbooking.destinations') }}">{{ __('translate.Destinations') }}</a></li>
                                 </ul>
                             </div>
                         </div>
@@ -217,7 +217,7 @@
             </div>
             <div class="tg-footer-copyright text-center">
                 <span>
-                    © {{ date('Y') }} <a href="{{ route('home') }}" class="text-white">Viva Egypt Travel</a>. {{ __('translate.Copyright') }}
+                    Copyright 2026, Viva Egypt Travel. All Rights Reserved. <span class="tg-developed-by">Developed by <a href="https://dipencil.com" target="_blank" rel="noopener" class="tg-developed-by-link"><img src="{{ asset('frontend/assets/img/pencil-logo.png') }}" alt="Pencil" class="tg-developed-by-logo"> dipencil.com</a></span>
                 </span>
             </div>
         </div>

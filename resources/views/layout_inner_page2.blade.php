@@ -256,19 +256,16 @@
                 <div class="social-links">
                     <ul class="list-wrap">
                         @if ($footer->facebook)
-                            <li><a href="{{ $footer->facebook }}"><i class="fab fa-facebook-f"></i></a></li>
+                            <li><a href="https://www.facebook.com/VivaEgyptTravelExcursions" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a></li>
                         @endif
                         @if ($footer->twitter)
-                            <li><a href="{{ $footer->twitter }}"><i class="fab fa-twitter"></i></a></li>
+                            <li><a href="https://x.com/VivaEgyptTravel" target="_blank" rel="noopener" aria-label="X"><i class="fab fa-twitter"></i></a></li>
                         @endif
                         @if ($footer->instagram)
-                            <li><a href="{{ $footer->instagram }}"><i class="fab fa-instagram"></i></a></li>
-                        @endif
-                        @if ($footer->linkedin)
-                            <li><a href="{{ $footer->linkedin }}"><i class="fab fa-linkedin-in"></i></a></li>
+                            <li><a href="https://www.instagram.com/vivaegypttravel/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a></li>
                         @endif
                         @if ($footer->youtube)
-                            <li><a href="{{ $footer->youtube }}"><i class="fab fa-youtube"></i></a></li>
+                            <li><a href="https://www.youtube.com/@vivaegypttravel8857" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a></li>
                         @endif
                     </ul>
                 </div>
@@ -318,22 +315,16 @@
                                 </div>
                                 <div class="tg-footer-social">
                                     @isset($footer->facebook)
-                                        <a href="{{ $footer->facebook }}"><i class="fa-brands fa-facebook-f"></i></a>
+                                        <a href="https://www.facebook.com/VivaEgyptTravelExcursions" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
                                     @endisset
                                     @isset($footer->twitter)
-                                        <a href="{{ $footer->twitter }}"><i class="fa-brands fa-twitter"></i></a>
+                                        <a href="https://x.com/VivaEgyptTravel" target="_blank" rel="noopener" aria-label="X"><i class="fa-brands fa-twitter"></i></a>
                                     @endisset
                                     @isset($footer->instagram)
-                                        <a href="{{ $footer->instagram }}"><i class="fa-brands fa-instagram"></i></a>
-                                    @endisset
-                                    @isset($footer->pinterest)
-                                        <a href="{{ $footer->pinterest }}"><i class="fa-brands fa-pinterest-p"></i></a>
+                                        <a href="https://www.instagram.com/vivaegypttravel/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
                                     @endisset
                                     @isset($footer->youtube)
-                                        <a href="{{ $footer->youtube }}"><i class="fa-brands fa-youtube"></i></a>
-                                    @endisset
-                                    @isset($footer->linkedin)
-                                        <a href="{{ $footer->linkedin }}"><i class="fa-brands fa-linkedin"></i></a>
+                                        <a href="https://www.youtube.com/@vivaegypttravel8857" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
                                     @endisset
                                 </div>
                             </div>
@@ -424,7 +415,7 @@
             </div>
             <div class="tg-footer-copyright text-center">
                 <span>
-                    {{ $footer->copyright }}
+                    Copyright 2026, Viva Egypt Travel. All Rights Reserved. <span class="tg-developed-by">Developed by <a href="https://dipencil.com" target="_blank" rel="noopener" class="tg-developed-by-link"><img src="{{ asset('frontend/assets/img/pencil-logo.png') }}" alt="Pencil" class="tg-developed-by-logo"> dipencil.com</a></span>
                 </span>
             </div>
         </div>

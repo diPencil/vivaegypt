@@ -65,7 +65,7 @@
                               stroke="#C62828" stroke-width="0.977778" stroke-linecap="round"
                               stroke-linejoin="round" />
                       </svg>
-                      {{ $latest_blog->created_at->format('d-m-Y') }}
+                      {{ $latest_blog->updated_at->format('d-m-Y') }}
                   </span>
               </div>
           </div>

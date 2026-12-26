@@ -28,12 +28,12 @@
                     <div class="tg-cta-3-apps pt-15 d-flex align-items-center">
 
                         <a class="mb-10 d-inline-block mr-5"
-                            href="{{ getTranslatedValue($theme5_cta, 'google_play_link') }}">
-                            <img src="{{ asset('frontend/assets/img/shape/google.png') }}" alt=""></a>
+                            href="tel:+201103900468">
+                            <img src="{{ asset('frontend/assets/img/shape/badge-call-us.png') }}" alt=""></a>
 
                         <a class="mb-10 d-inline-block"
-                            href="{{ getTranslatedValue($theme5_cta, 'apple_store_link') }}">
-                            <img src="{{ asset('frontend/assets/img/shape/app.png') }}" alt="">
+                            href="{{ url('/contact-us') }}">
+                            <img src="{{ asset('frontend/assets/img/shape/badge-booking-request.png') }}" alt="">
                         </a>
 
                     </div>

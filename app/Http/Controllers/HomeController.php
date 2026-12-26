@@ -251,6 +251,9 @@ class HomeController extends Controller
     {
         $faq = getContent('faq_section.content', true);
 
+        $admin_faqs = Faq::with('front_translate')->orderBy('id')->get()
+            ->filter(fn ($item) => filled($item->question));
+
         $footer_cta = getContent('footer_cta.content', true);
 
         $seo_setting = SeoSetting::where('id', 4)->first();
@@ -259,6 +262,7 @@ class HomeController extends Controller
 
         return view('faq', [
             'faq' => $faq,
+            'admin_faqs' => $admin_faqs,
             'seo_setting' => $seo_setting,
             'breadcrumb_title' => $breadcrumb_title,
             'footer_cta' => $footer_cta

@@ -48,7 +48,7 @@
                             </h3>
                             <div class="tg-blog-date mb-10">
                                 <span class="mr-20"><i class="fa-light fa-calendar"></i>
-                                    {{ $blog->created_at->format('jS M, Y') }}</span>
+                                    {{ $blog->updated_at->format('jS M, Y') }}</span>
 
                                 @if ($blog?->translate?->reading_time)
                                     <span><i class="fa-regular fa-clock"></i>

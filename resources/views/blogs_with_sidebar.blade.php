@@ -41,7 +41,7 @@
                                                     stroke="#C62828" stroke-width="0.977778" stroke-linecap="round"
                                                     stroke-linejoin="round" />
                                             </svg>
-                                            {{ $blog->created_at->format('d M, Y') }}
+                                            {{ $blog->updated_at->format('d M, Y') }}
                                         </span>
                                         <span>
                                             <svg width="18" height="14" xmlns="http://www.w3.org/2000/svg"

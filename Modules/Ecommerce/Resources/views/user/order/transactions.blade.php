@@ -7,7 +7,7 @@
     <nav class="breadcrumbs">
         <ul>
             <li><a href="{{ route('user.dashboard') }}">{{ __('translate.Home') }}</a></li>
-            <li> {{ __('translate.Transactions ') }} </li>
+            <li> {{ __('translate.Transactions') }} </li>
         </ul>
     </nav>
 @endsection

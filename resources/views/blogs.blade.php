@@ -45,7 +45,7 @@
                                                             stroke="#C62828" stroke-width="0.977778" stroke-linecap="round"
                                                             stroke-linejoin="round" />
                                                     </svg>
-                                                    {{ $blog->created_at->format('d-m-Y') }}
+                                                    {{ $blog->updated_at->format('d-m-Y') }}
                                                 </span>
                                                 @if ($blog->translate?->reading_time)
                                                     <span>

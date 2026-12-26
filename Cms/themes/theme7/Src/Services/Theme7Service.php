@@ -94,10 +94,10 @@ class Theme7Service
     {
         return Cache::remember('theme7_social_links', 3600, function () {
             return getContent('social_links.element') ?? [
-                ['platform' => 'facebook', 'url' => '#', 'icon' => 'fab fa-facebook'],
-                ['platform' => 'twitter', 'url' => '#', 'icon' => 'fab fa-twitter'],
-                ['platform' => 'instagram', 'url' => '#', 'icon' => 'fab fa-instagram'],
-                ['platform' => 'linkedin', 'url' => '#', 'icon' => 'fab fa-linkedin']
+                ['platform' => 'facebook', 'url' => 'https://www.facebook.com/VivaEgyptTravelExcursions', 'icon' => 'fab fa-facebook'],
+                ['platform' => 'twitter', 'url' => 'https://x.com/VivaEgyptTravel', 'icon' => 'fab fa-twitter'],
+                ['platform' => 'instagram', 'url' => 'https://www.instagram.com/vivaegypttravel/', 'icon' => 'fab fa-instagram'],
+                ['platform' => 'youtube', 'url' => 'https://www.youtube.com/@vivaegypttravel8857', 'icon' => 'fab fa-youtube']
             ];
         });
     }

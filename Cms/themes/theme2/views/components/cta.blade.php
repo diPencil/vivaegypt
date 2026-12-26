@@ -27,13 +27,13 @@
                             </div>
                             <div class="col-lg-4 col-md-6">
                                 <div class="tg-cta-apps">
-                                    <a target="_blank" class="mb-20 d-inline-block mr-5"
-                                        href="{{ getTranslatedValue($theme2_cta, 'google_play_link') }}">
-                                        <img src="{{ asset('frontend/assets/img/shape/google.png') }}" alt="">
+                                    <a class="mb-20 d-inline-block mr-5"
+                                        href="tel:+201103900468">
+                                        <img src="{{ asset('frontend/assets/img/shape/badge-call-us.png') }}" alt="">
                                     </a>
-                                    <a target="_blank" class="mb-20 d-inline-block"
-                                        href="{{ getTranslatedValue($theme2_cta, 'apple_store_link') }}"><img
-                                            src="{{ asset('frontend/assets/img/shape/app.png') }}" alt="">
+                                    <a class="mb-20 d-inline-block"
+                                        href="{{ url('/contact-us') }}"><img
+                                            src="{{ asset('frontend/assets/img/shape/badge-booking-request.png') }}" alt="">
                                     </a>
                                 </div>
                             </div>

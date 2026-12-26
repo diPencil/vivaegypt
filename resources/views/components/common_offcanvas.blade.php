@@ -23,19 +23,16 @@
         </div>
         <div class="offCanvas__social-icon mt-30">
             @if ($footer->facebook)
-                <a href="{{ $footer->facebook }}"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.facebook.com/VivaEgyptTravelExcursions" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
             @endif
             @if ($footer->twitter)
-                <a href="{{ $footer->twitter }}"><i class="fab fa-twitter"></i></a>
+                <a href="https://x.com/VivaEgyptTravel" target="_blank" rel="noopener" aria-label="X"><i class="fab fa-twitter"></i></a>
             @endif
             @if ($footer->instagram)
-                <a href="{{ $footer->instagram }}"><i class="fab fa-instagram"></i></a>
-            @endif
-            @if ($footer->linkedin)
-                <a href="{{ $footer->linkedin }}"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://www.instagram.com/vivaegypttravel/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
             @endif
             @if ($footer->youtube)
-                <a href="{{ $footer->youtube }}"><i class="fab fa-youtube"></i></a>
+                <a href="https://www.youtube.com/@vivaegypttravel8857" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
             @endif
         </div>
         @if (isset($language_list) && count($language_list) > 1)

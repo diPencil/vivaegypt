@@ -3912,3 +3912,38 @@ body.td_theme_2 #header-sticky.header-sticky {
     color: #333;
     font-weight: 600;
 }
+
+/* Viva: developed-by credit + blog article body normalization */
+.tg-developed-by { margin-inline-start: 6px; white-space: nowrap; }
+.tg-developed-by-link { color: inherit; text-decoration: none; }
+.tg-developed-by-link:hover { text-decoration: underline; }
+.tg-developed-by-logo { height: 18px; width: auto; vertical-align: middle; margin: 0 4px; }
+.tg-blog-article-body p,
+.tg-blog-article-body > p:first-child {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 28px;
+    text-transform: none;
+    color: var(--tg-grey-1);
+    margin-bottom: 16px;
+}
+.tg-blog-article-body h2 { font-size: 26px; line-height: 1.3; text-transform: none; margin: 28px 0 12px; }
+.tg-blog-article-body h3 { font-size: 22px; line-height: 1.35; text-transform: none; margin: 24px 0 10px; }
+.tg-blog-article-body h4 { font-size: 18px; line-height: 1.4; text-transform: none; margin: 20px 0 8px; }
+.tg-blog-article-body ul, .tg-blog-article-body ol { margin-bottom: 16px; }
+
+/* Viva RTL fixes 2026-12-27 */
+html[dir="rtl"] body { text-align: right; }
+html[dir="rtl"] .text-capitalize { text-transform: none; }
+html[dir="rtl"] .tg-blog-article-body, html[dir="rtl"] .tg-blog-article-body p { text-align: right; }
+html[dir="rtl"] input[type="tel"], html[dir="rtl"] input[type="email"], html[dir="rtl"] input[type="number"],
+html[dir="rtl"] a[href^="tel:"], html[dir="rtl"] a[href^="mailto:"] { direction: ltr; unicode-bidi: embed; }
+html[dir="rtl"] .breadcrumb-item + .breadcrumb-item::before { float: right; padding-left: .5rem; padding-right: 0; transform: scaleX(-1); }
+html[dir="rtl"] .swiper-button-next { left: 10px; right: auto; }
+html[dir="rtl"] .swiper-button-prev { right: 10px; left: auto; }
+html[dir="rtl"] .swiper-button-next:after, html[dir="rtl"] .swiper-button-prev:after { transform: scaleX(-1); }
+html[dir="rtl"] select.form-select, html[dir="rtl"] .form-select { background-position: left .75rem center; padding-left: 2.25rem; padding-right: .75rem; }
+html[dir="rtl"] .offcanvas-start { right: 0; left: auto; transform: translateX(100%); }
+html[dir="rtl"] .offcanvas-start.show { transform: none; }
+html[dir="rtl"] .tg-listing-card-title, html[dir="rtl"] .tg-section-title, html[dir="rtl"] .tg-chose-list-title { text-align: right; }
+html[dir="rtl"] .flatpickr-calendar { direction: rtl; }
