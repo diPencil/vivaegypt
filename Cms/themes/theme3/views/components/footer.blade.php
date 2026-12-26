@@ -120,7 +120,7 @@
         </div>
         <div class="tg-footer-copyright text-center">
             <span>
-                {{ __('brand.copyright') }} <span class="tg-developed-by">Developed by <a href="https://dipencil.com" target="_blank" rel="noopener" class="tg-developed-by-link"><img src="{{ asset('frontend/assets/img/pencil-logo.png') }}" alt="Pencil" class="tg-developed-by-logo"> dipencil.com</a></span>
+                {{ __('brand.copyright') }} <span class="tg-developed-by">Developed by <a href="https://dipencil.com" target="_blank" rel="noopener" class="tg-developed-by-link"><img src="{{ asset('frontend/assets/img/pencil-logo-white.png') }}" alt="Pencil" class="tg-developed-by-logo"> dipencil.com</a></span>
             </span>
         </div>
     </div>

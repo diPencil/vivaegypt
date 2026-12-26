@@ -18,10 +18,10 @@
                         <div class="tg-cta-3-apps d-flex align-items-center">
                             <a class="d-inline-block mr-10"
                                 href="tel:+201103900468">
-                                <img src="{{ asset('frontend/assets/img/shape/badge-call-us.png') }}" alt=""></a>
+                                <img src="{{ asset('frontend/assets/img/shape/badge-call-us.png') }}" class="viva-cta-badge" alt="Call us now"></a>
 
                             <a class="d-inline-block" href="{{ url('/contact-us') }}">
-                                <img src="{{ asset('frontend/assets/img/shape/badge-booking-request.png') }}" alt="">
+                                <img src="{{ asset('frontend/assets/img/shape/badge-booking-request.png') }}" class="viva-cta-badge" alt="Send a booking request">
                             </a>
                         </div>
                     </div>

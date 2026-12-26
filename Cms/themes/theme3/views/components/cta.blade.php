@@ -29,11 +29,11 @@
                                 <div class="tg-cta-apps">
                                     <a class="mb-20 d-inline-block mr-5"
                                         href="tel:+201103900468">
-                                        <img src="{{ asset('frontend/assets/img/shape/badge-call-us.png') }}" alt="">
+                                        <img src="{{ asset('frontend/assets/img/shape/badge-call-us.png') }}" class="viva-cta-badge" alt="Call us now">
                                     </a>
                                     <a class="mb-20 d-inline-block"
                                         href="{{ url('/contact-us') }}"><img
-                                            src="{{ asset('frontend/assets/img/shape/badge-booking-request.png') }}" alt="">
+                                            src="{{ asset('frontend/assets/img/shape/badge-booking-request.png') }}" class="viva-cta-badge" alt="Send a booking request">
                                     </a>
                                 </div>
                             </div>

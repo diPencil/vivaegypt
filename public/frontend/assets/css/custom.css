@@ -3917,7 +3917,7 @@ body.td_theme_2 #header-sticky.header-sticky {
 .tg-developed-by { margin-inline-start: 6px; white-space: nowrap; }
 .tg-developed-by-link { color: inherit; text-decoration: none; }
 .tg-developed-by-link:hover { text-decoration: underline; }
-.tg-developed-by-logo { height: 18px; width: auto; vertical-align: middle; margin: 0 4px; }
+.tg-developed-by-logo { height: 20px !important; width: auto !important; max-width: 110px !important; object-fit: contain; vertical-align: middle; display: inline-block; margin: 0 4px; }
 .tg-blog-article-body p,
 .tg-blog-article-body > p:first-child {
     font-size: 16px;
@@ -3947,3 +3947,26 @@ html[dir="rtl"] .offcanvas-start { right: 0; left: auto; transform: translateX(1
 html[dir="rtl"] .offcanvas-start.show { transform: none; }
 html[dir="rtl"] .tg-listing-card-title, html[dir="rtl"] .tg-section-title, html[dir="rtl"] .tg-chose-list-title { text-align: right; }
 html[dir="rtl"] .flatpickr-calendar { direction: rtl; }
+/* Viva CTA badges: keep call/booking badges at store-badge size */
+img.viva-cta-badge,
+.tg-cta-apps img[src*="badge-call-us"],
+.tg-cta-apps img[src*="badge-booking-request"],
+.tg-cta-3-apps img[src*="badge-call-us"],
+.tg-cta-3-apps img[src*="badge-booking-request"] {
+    height: 54px !important;
+    width: auto !important;
+    max-width: 190px !important;
+    object-fit: contain;
+    display: inline-block;
+    vertical-align: middle;
+}
+@media (max-width: 767.98px) {
+    img.viva-cta-badge,
+    .tg-cta-apps img[src*="badge-call-us"],
+    .tg-cta-apps img[src*="badge-booking-request"],
+    .tg-cta-3-apps img[src*="badge-call-us"],
+    .tg-cta-3-apps img[src*="badge-booking-request"] {
+        height: 48px !important;
+        max-width: 170px !important;
+    }
+}
