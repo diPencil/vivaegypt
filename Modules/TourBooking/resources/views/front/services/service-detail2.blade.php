@@ -313,7 +313,7 @@
 
                                     @if ($service?->translation?->description)
                                         <div class="tg-tour-about-inner">
-                                            {!! $service?->translation?->description !!}
+                                            {!! str_replace(['>Overview<', '>Trip Highlights<', '>Pricing Options<', '>What to Bring<', '>Included<', '>Excluded<'], ['>' . __('translate.Overview') . '<', '>' . __('translate.Trip Highlights') . '<', '>' . __('translate.Pricing Options') . '<', '>' . __('translate.What to Bring') . '<', '>' . __('translate.Included') . '<', '>' . __('translate.Excluded') . '<'], $service?->translation?->description) !!}
                                         </div>
                                     @endif
 

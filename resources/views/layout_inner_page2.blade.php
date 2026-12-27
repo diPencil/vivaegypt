@@ -448,7 +448,7 @@
             <button type="button" class="btn-close cookie_consent_close_btn" aria-label="Close"></button>
 
             <h5>{{ __('translate.Cookies') }}</h5>
-            <p>{{ $general_setting->cookie_consent_message }}</p>
+            <p>{{ __('translate.cookie_consent_message') }}</p>
 
 
             <a href="javascript:;"

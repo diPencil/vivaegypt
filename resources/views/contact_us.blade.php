@@ -34,7 +34,7 @@
                                 </div>
                                 <div class="item">
                                     <span>{{ __('translate.Address') }} :</span>
-                                    <a href="#"> {{ $contact_us->address }} </a>
+                                    <a href="#"> {{ session('front_lang') && session('front_lang') !== 'en' ? __('brand.office_hurghada') : $contact_us->address }} </a>
                                 </div>
                             </div>
                         </div>
@@ -69,7 +69,7 @@
                                         <span class="text-danger error-email"></span>
                                     </div>
                                     <div class="col-lg-6 mb-25">
-                                        <input class="input" type="text" name="website" placeholder="Website">
+                                        <input class="input" type="text" name="website" placeholder="{{ __('translate.Website') }}">
                                         <span class="text-danger error-website"></span>
                                     </div>
                                     <div class="col-lg-6 mb-25">

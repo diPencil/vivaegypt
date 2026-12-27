@@ -30,7 +30,7 @@
                                                 <i class="{{ $service_type->icon }}"></i>
                                             @endif
                                         </span>
-                                        <span>{{ $service_type->localized_name }}</span>
+                                        <span>{{ $service_type->localized_name !== $service_type->name ? $service_type->localized_name : ((($st = __('translate.' . $service_type->name)) !== 'translate.' . $service_type->name) ? $st : $service_type->localized_name) }}</span>
                                     </button>
                                 @endforeach
                             </div>

@@ -166,13 +166,14 @@ $('.project-active-two').imagesLoaded(function () {
 /*===========================================
       =       Odometer Active    =
 =============================================*/
-$('.odometer').appear(function (e) {
-	var odo = $(".odometer");
-	odo.each(function () {
-		var countNumber = $(this).attr("data-count");
-		$(this).html(countNumber);
+function vivaRunCounters() {
+	$(".odometer").each(function () {
+		var countNumber = String($(this).attr("data-count") || "").replace(/[^0-9.]/g, "");
+		if (countNumber !== "") { $(this).html(countNumber); }
 	});
-});
+}
+$('.odometer').appear(function (e) { vivaRunCounters(); });
+setTimeout(vivaRunCounters, 1200);
 
 
 /*===========================================

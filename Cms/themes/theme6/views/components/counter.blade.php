@@ -19,7 +19,7 @@
                             </span>
                             <div class="tg-counter-content p-relative">
                                 <h2 class="tg-counter-title count"><span class="odometer"
-                                        data-count="{{ $slide['number'] }}"></span>{{ $slide['number_suffix'] }}</h2>
+                                        data-count="{{ $slide['number'] }}">{{ preg_replace('/[^0-9.]/', '', $slide['number']) }}</span>{{ $slide['number_suffix'] }}</h2>
                                 <span class="tg-counter-subtitle">{{ $slide['title'] }}</span>
                             </div>
                         </div>

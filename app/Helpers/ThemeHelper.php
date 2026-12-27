@@ -278,7 +278,8 @@ if (!function_exists('render_menu_item')) {
             }
         }
         
-        $title = $args['link_before'] . $item->title . $args['link_after'];
+        $vivaTitle = trim($item->title); $vivaTranslated = __('translate.' . $vivaTitle); if ($vivaTranslated !== 'translate.' . $vivaTitle) { $vivaTitle = $vivaTranslated; }
+        $title = $args['link_before'] . $vivaTitle . $args['link_after'];
         $item_output .= $args['before'] . '<a' . $attributes . '>';
         
         // Add icon if exists

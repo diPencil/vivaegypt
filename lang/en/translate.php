@@ -2305,4 +2305,5 @@ return [
     'You do not have permission to access this section' => 'You do not have permission to access this section',
     'Dev Admin' => 'Dev Admin',
     'Super Admin' => 'Super Admin',
+    'cookie_consent_message' => 'We use cookies to improve your browsing experience and remember your language and currency preferences. By continuing to use this site, you accept our use of cookies.',
 ];

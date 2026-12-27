@@ -112,15 +112,16 @@
                                         <i class="fa-solid fa-earth-africa text-primary mr-15"></i>
                                         <div>
                                             <span class="d-block text-muted text-xs uppercase">{{ __('translate.Country') }}</span>
-                                            <span class="font-weight-bold">{{ $destination->country }}</span>
+                                            <span class="font-weight-bold">{{ ($ct = __('translate.' . $destination->country)) !== 'translate.' . $destination->country ? $ct : $destination->country }}</span>
                                         </div>
                                     </li>
-                                    @if($destination->region)
+                                    @php $vivaRegionMap = ['Hurghada' => 'Red Sea', 'Marsa Alam' => 'Red Sea', 'Sharm El Sheikh' => 'Red Sea', 'Cairo' => 'Nile Valley', 'Luxor' => 'Nile Valley', 'Aswan' => 'Nile Valley']; $vivaRegion = $vivaRegionMap[$destination->name] ?? null; @endphp
+                                    @if($vivaRegion)
                                         <li class="d-flex align-items-center mb-15">
                                             <i class="fa-solid fa-map-pin text-primary mr-15"></i>
                                             <div>
                                                 <span class="d-block text-muted text-xs">{{ __('translate.Region') }}</span>
-                                                <span class="font-weight-bold">{{ $destination->region }}</span>
+                                                <span class="font-weight-bold">{{ ($rt = __('translate.' . $vivaRegion)) !== 'translate.' . $vivaRegion ? $rt : $vivaRegion }}</span>
                                             </div>
                                         </li>
                                     @endif
@@ -128,7 +129,7 @@
                                         <i class="fa-solid fa-person-walking-luggage text-primary mr-15"></i>
                                         <div>
                                             <span class="d-block text-muted text-xs">{{ __('translate.Travel Style') }}</span>
-                                            <span class="font-weight-bold">{{ $destination->is_popular ? 'Top Rated' : 'Exploring' }}</span>
+                                            <span class="font-weight-bold">{{ $destination->is_popular ? __('translate.Top Rated') : __('translate.Exploring') }}</span>
                                         </div>
                                     </li>
                                 </ul>
